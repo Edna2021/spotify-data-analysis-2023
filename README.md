@@ -236,3 +236,16 @@ Mais do que construir gráficos e dashboards, a experiência reforçou a import�
 Analisar dados não é apenas encontrar respostas, mas compreender o quanto podemos confiar nelas.
 
 Projeto desenvolvido para fins educacionais e de construção de portfólio profissional.
+
+## 11. Documentação e materiais de apoio
+
+- Ficha técnica do projeto (PDF): https://drive.google.com/file/d/1NnKwOlhw--blPzY9swQYMI3avivuug36/view?usp=drive_link
+- Planilhas utilizadas nas análises: [https://docs.google.com/spreadsheets/d/1mBT4Rk3i9sF3DQ6fwYwhs_NIoH4yibh1GmlI3wrdAMg/edit?usp=drive_link](https://docs.google.com/spreadsheets/d/1a3jSl8xQs4lmb5GE5uOObbCbei--ritvePYzxKpZihg/edit?gid=1093674630#gid=1093674630 )
+- Referências e fontes consultadas:
+  
+  a. https://www.anamid.com.br/como-o-shazam-transforma-a-experiencia-musical-com-tecnologia-de-reconhecimento-de-audio/
+  
+  b. https://www.youtube.com/watch?v=Gx5S8Ry54TU
+  
+  
+  
