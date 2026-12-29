@@ -179,8 +179,7 @@ Foi desenvolvido um dashboard no Looker Studio, organizado em sete páginas:
 6. D. Sazonalidade (H5).
 7. Metodologia.
 
-Acesse o dashboard interativo: [[INSERIR LINK PÚBLICO DO LOOKER STUDIO]
-](https://datastudio.google.com/reporting/06e998b3-afdb-47b5-8758-8bea4a1f0a17)
+Acesse o dashboard interativo: https://datastudio.google.com/reporting/06e998b3-afdb-47b5-8758-8bea4a1f0a17
 
 ## **8. Competências desenvolvidas**
 
